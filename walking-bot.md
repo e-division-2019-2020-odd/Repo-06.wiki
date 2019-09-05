@@ -1,0 +1,2 @@
+# WALKING BOT- team 6
+Legged robots are a type of mobile robot, which use articulated limbs, such as leg mechanisms, to provide locomotion. They are more versatile than wheeled robots and can traverse many different terrains, though these advantages require increased complexity and power consumption. Legged robots often imitate legged animals, such as humans or insects, in an example of biomimicry.
