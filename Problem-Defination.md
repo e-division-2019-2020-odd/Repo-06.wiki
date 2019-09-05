@@ -17,3 +17,27 @@
 |5. How do you want to send information from the robot sensors to robot controllers? |
 |6. What is the degree of freedom (movement)in bot ? how it should be determined ?|
 |7. | 
+
+
+
+
+|Observation and from lit.survey| Requirements |
+| ----------------------------- | ------------ |
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
+
+## 1.1 Clients objectives
+ 
+|Sr no | Objectives |
+| ---- | ---------- |
+|1. |
+|2.|
+|3.|
+|4.|
+|5.|
+
+## 1.2 Prioritize the identified desgin objevtives 
+
