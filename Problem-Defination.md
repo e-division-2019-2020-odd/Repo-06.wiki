@@ -10,11 +10,11 @@
 
 | Questions such as | Answer | Objective | Function | Constraints |
 | ----------------- | ------ | --------- | -------- | ----------- |
-|1. What is the purpose of this walking bot? |
-|2. What type of sensors are required in bot? |
-|3. How many legs must the bot have?|
-|4. Should the bot be automatic or remote control? |
-|5. How do you want to send information from the robot sensors to robot controllers? |
+|1. What is the purpose of this walking bot? | to showcase in biology lab about how different animals and insects walk|
+|2. What type of sensors are required in bot?| light, sound, naviagation|
+|3. How many legs must the bot have?| 4-6 legs|
+|4. Should the bot be automatic or remote control? | it should be automatic|
+|5.|
 |6. What is the degree of freedom (movement)in bot ? how it should be determined ?|
 |7. how much should the bot weigh?|
 |8. how big should the bot be?|
