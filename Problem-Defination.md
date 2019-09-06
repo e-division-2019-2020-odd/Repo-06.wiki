@@ -14,10 +14,10 @@
 |2. What type of sensors are required in bot?| light, sound, naviagation|
 |3. How many legs must the bot have?| 4-6 legs|
 |4. Should the bot be automatic or remote control? | it should be automatic|
-|5.|
-|6. What is the degree of freedom (movement)in bot ? how it should be determined ?|
-|7. how much should the bot weigh?|
-|8. how big should the bot be?|
+|5. how much does the bot weigh?| around 3 kg|
+|6. What is the cost of the bot| around 3000-5000 Rs|
+|7.|
+|8. how big should the bot be?| maximum 1*1*1 foot|
 |9. how many different types of walking mechanisms should the bot exhibit?|
 |10. how much does the bot cost?|
 |11. can we change the speed of the bot?|
