@@ -15,3 +15,36 @@ Large payload
 Maintenance issue: leaking
 Pneumatic
 Inexpensive and simple, but cannot be precisely controlled
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://slideplayer.com/slide/7361998/
