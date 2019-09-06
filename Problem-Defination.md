@@ -10,7 +10,7 @@
 
 | Questions such as | Answer | Objective | Function | Constraints |
 | ----------------- | ------ | --------- | -------- | ----------- |
-1. |What is the purpose of this walking bot? | to showcase in biology lab about how different animals and insects walk|
+|1. |What is the purpose of this walking bot? | to showcase in biology lab about how different animals and insects walk|
 1. |What type of sensors are required in bot?| light, sound, naviagation|
 1. |How many legs must the bot have?| 4-6 legs|
 1. |Should the bot be automatic or remote control? | it should be automatic|
