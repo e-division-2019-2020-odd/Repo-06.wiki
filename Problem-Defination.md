@@ -10,13 +10,19 @@
 
 | Questions such as | Answer | Objective | Function | Constraints |
 | ----------------- | ------ | --------- | -------- | ----------- |
-|1. What are basic aspects of the walking bot? |
+|1. What is the purpose of this walking bot? |
 |2. What type of sensors are required in bot? |
-|3. How efficient is bot?|
-|4. Do you want any artificial intelligence in your bot ? |
+|3. How many legs must the bot have?|
+|4. Should the bot be automatic or remote control? |
 |5. How do you want to send information from the robot sensors to robot controllers? |
 |6. What is the degree of freedom (movement)in bot ? how it should be determined ?|
-|7. | 
+|7. how much should the bot weigh?|
+|8. how big should the bot be?|
+|9. how many different types of walking mechanisms should the bot exhibit?|
+|10. how much does the bot cost?|
+|11. can we change the speed of the bot?|
+
+ 
 
 
 
