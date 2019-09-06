@@ -17,11 +17,10 @@
 |5. how long does the battery last?| 4-5 hours|
 |6. how big should the bot be?| maximum 1*1*1 foot|
 |7. how many different types of walking mechanisms should the bot exhibit?| like insects or animals |
-|8. how will the bot balance its body | it has feet or foot pad|
-|9. What age group of children can handle it ?| children between the age of 5-10 can use it|  
-|10. what is the body of the bot made of?| light weight metal and plastic|
-|11. how will the bot be able to interact with the kids?| kids will be able to interact with it with the help of buttons |
-|12. what learning is expected for children?| about diversity in the way the bones are arranged for walking||||||
+|8. What age group of children can handle it ?| children between the age of 5-10 can use it|  
+|9. what is the body of the bot made of?| light weight metal and plastic|
+|10. how will the bot be able to interact with the kids?| kids will be able to interact with it with the help of buttons |
+|11. what learning is expected for children?| about diversity in the way the bones are arranged for walking||||||
  
 
 
