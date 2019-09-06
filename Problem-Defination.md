@@ -16,11 +16,12 @@
 |4. Should the bot be automatic or remote control? | it should be automatic|
 |5. how much does the bot weigh?| around 3 kg|
 |6. What is the cost of the bot| around 3000-5000 Rs|
-|7.|
+|7. how long does the battery last?| 4-5 hours|
 |8. how big should the bot be?| maximum 1*1*1 foot|
-|9. how many different types of walking mechanisms should the bot exhibit?| like insects|
-|10. |
+|9. how many different types of walking mechanisms should the bot exhibit?| like insects or animals |
+|10. how will the bot balance its body | it has feet or foot pad|
 |11. can we change the speed of the bot?|
+|12. what is the body of made of?|
 
  
 
