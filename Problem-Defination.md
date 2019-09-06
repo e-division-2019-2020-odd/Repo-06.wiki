@@ -18,8 +18,8 @@
 |6. What is the cost of the bot| around 3000-5000 Rs|
 |7.|
 |8. how big should the bot be?| maximum 1*1*1 foot|
-|9. how many different types of walking mechanisms should the bot exhibit?|
-|10. how much does the bot cost?|
+|9. how many different types of walking mechanisms should the bot exhibit?| like insects|
+|10. |
 |11. can we change the speed of the bot?|
 
  
