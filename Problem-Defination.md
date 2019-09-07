@@ -19,8 +19,8 @@
 |7. how many different types of walking mechanisms should the bot exhibit?| like insects or animals | must be able to walk like animal or insect| - | atleast one animal or insect's  walking mimicry | 
 |8. What age group of children can handle it ?| children between the age of 10-13 can use it| user friendly | - | - |
 |9. what is the body of the bot made of?| light weighted metal and plastic| -| - | light weighted |
-|10. what learning is expected for children?| about diversity in the way the bones are arranged for walking|
-|11. what different movements can the bot do?| move forward and backward|
+|10. what learning is expected for children?| about diversity in the way the bones are arranged for walking| learning reference| - | -|
+|11. what different movements can the bot do?| move forward and backward| able to move in different directions | - | atleast forward and backward | 
  
 
 
