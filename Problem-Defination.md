@@ -46,3 +46,25 @@
 
 ## 1.2 Prioritize the identified desgin objevtives 
 
+Priority among various objectives is set through a technique called Pair wise comparison chart (PCC)
+
+| Objectives |          |          |          |          |
+| ---------- | -------- | -------- | -------- | -------- |
+|            |
+|            |
+|            |
+|            |
+|            |  
+
+Rank the objectives in order of decreasing value of importance and the list is 
+1.
+2.
+3.
+4.
+5.
+ 
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 The problem definition is formulated as follows :
+
+
+
+
