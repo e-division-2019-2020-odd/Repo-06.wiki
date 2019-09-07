@@ -44,7 +44,7 @@
 |4.|
 |5.|
 
-## 1.2 Prioritize the identified desgin objevtives 
+## 1.2 Prioritize the identified design objectives 
 
 Priority among various objectives is set through a technique called Pair wise comparison chart (PCC)
 
@@ -56,7 +56,8 @@ Priority among various objectives is set through a technique called Pair wise co
 |            |
 |            |  
 
-Rank the objectives in order of decreasing value of importance and the list is 
+|Rank the objectives in order of decreasing value of importance and the list is:|
+| ----------------------------------------------------------------------------- |
 |1.|
 |2.|
 |3.|
@@ -65,12 +66,14 @@ Rank the objectives in order of decreasing value of importance and the list is
  
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 The problem definition is formulated as follows 
 
+
 Problem definition version 1.1
 (Prioritized objectives in statements)
 
 
+
 | 1.3 Identify constraints |
-| -------------------- --- |
+| ------------------------ |
 |1.|
 |2.|
 |3.|
@@ -80,7 +83,8 @@ Problem definition version 1.1
 Problem definition version 1.2
 (Prioritize objectives and constraints in statements)
 
-1.3 Establish functions
+|1.3 Establish functions|
+| --------------------- |
 |1.|
 |2.|
 |3.|
