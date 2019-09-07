@@ -40,9 +40,10 @@
 | ---- | ---------- |
 |1.| the bot must be made safe (use of safe metal and plastic)|
 |2.| the bot must not malfunction due to electrical short circuits|
-|3.| the bot must be affordable|
-|4.|
-|5.|
+|3.| the bot must be affordable (less initial cost, low maintenance|
+|4.| the bot must be user friendly (easy to use, easy to carry)|
+|5.| the bot must not occupy a lot of space|
+|6.| the bot must have a good battery backup (easily chargeable)|
 
 ## 1.2 Prioritize the identified design objectives 
 
