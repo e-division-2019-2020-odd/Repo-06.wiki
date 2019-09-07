@@ -45,7 +45,7 @@ Following Was The Information Obtained Through Basic Research And Customer Inter
 
 ## 1.2 Prioritize The Identified Design Objectives 
 
-Priority Among Various Objectives Is Set Through A Technique Called Pair Wise Comparison Chart (PCC)
+## Priority Among Various Objectives Is Set Through A Technique Called Pair Wise Comparison Chart (PCC)
 
 | Objectives | Safety   | Cost Efficient |  User Friendly  |  Less Space  | Battery Efficiency | Score |
 | ---------- | -------- | -------------- | --------------- | ------------ | ------------------ | ----- |
@@ -55,8 +55,8 @@ Priority Among Various Objectives Is Set Through A Technique Called Pair Wise Co
 | Less Space | 0 | 0 | 1 | *** | 0 | 1 |
 | Battery Efficiency | 0 | 1 | 0 | 1 | *** | 2 |
 
-Based On The Information Gathered Through Interaction With Client, Initial Survey And Completing Phase 
-1.1 The Problem Definition Is Formulated As Follows 
+### Based On The Information Gathered Through Interaction With Client, Initial Survey And Completing Phase 
+## 1.1 The Problem Definition Is Formulated As Follows 
 
 | Problem Definition Version 1.1 |
 | -------------------------------|
@@ -67,8 +67,7 @@ Based On The Information Gathered Through Interaction With Client, Initial Surve
 |5. The bot must have a good battery backup (easily chargeable)|
 |6. The bot must occupy less space|
  
-Problem Definition Version 1.2
-
+## Problem Definition Version 1.2
 
 | Sr No. | Identify Constraints |
 | -------| ---------------------------------------------------- |
@@ -81,7 +80,7 @@ Problem Definition Version 1.2
 |7.| The bot must be light weighted and easy to handle|
 
 
-Problem Definition Version 1.3
+## Problem Definition Version 1.3
 
 |Sr No.|  Establish Functions|
 | ---- | -------------------------------------------------- |
