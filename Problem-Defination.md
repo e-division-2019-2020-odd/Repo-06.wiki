@@ -69,7 +69,8 @@ Problem definition version 1.1
 (Prioritized objectives in statements)
 
 
-1.3 Identify constraints 
+| 1.3 Identify constraints |
+| -------------------- --- |
 |1.|
 |2.|
 |3.|
