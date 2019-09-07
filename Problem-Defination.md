@@ -17,7 +17,7 @@
 |5. How long does the battery last?| 4-5 hours| easily chargeable | efficient | long lasting battery |
 |6. how big should the bot be?| maximum 1x1x1 foot| compatible | - | it must be small in size |
 |7. how many different types of walking mechanisms should the bot exhibit?| like insects or animals | must be able to walk like animal or insect| - | atleast one animal or insect's  walking mimicry | 
-|8. What age group of children can handle it ?| children between the age of 10-13 can use it| user friendly | - | - |
+|8. What age group of children can handle it ?| children between the age of 10-15 can use it| user friendly | - | - |
 |9. what is the body of the bot made of?| light weighted metal and plastic| -| - | light weighted |
 |10. what learning is expected for children?| about diversity in the way the bones are arranged for walking| learning reference| - | -|
 |11. what different movements can the bot do?| move forward and backward| able to move in different directions | - | atleast forward and backward | 
@@ -29,9 +29,9 @@
 |Observation and from lit.survey| Requirements |
 | ----------------------------- | ------------ |
 |1. Based on the weight of other bots and the weight that a child can easily carry| the bot's weight must not exceed 1.5 - 2 kg | 
-|2.|
-|3.|
-|4.|
+|2. a child can identify the movements of different animals and insects| bot is most suitable for the children of age group 10-15|
+|3. based on the cost of competing products in the market| cost of the bot is around 3000 Rs|
+|4. at the age of |
 |5.|
 
 ## 1.1 Clients objectives
