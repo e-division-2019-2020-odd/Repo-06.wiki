@@ -15,7 +15,7 @@
 |3. How much does the bot weigh?| around 3 kg | it must be light weighted |  -  | not more than 3-4 kg |
 |4. How much will the bot cost?| around 3000 Rs| - |  -  | the cost must be reasonable |
 |5. How long does the battery last?| 4-5 hours| easily chargeable | efficient | long lasting battery |
-|6. how big should the bot be?| maximum 1*1*1 foot| - | - | it must be small in size and compatible |
+|6. how big should the bot be?| maximum 1x1x1 foot| - | - | it must be small in size and compatible |
 |7. how many different types of walking mechanisms should the bot exhibit?| like insects or animals | must be able to walk like animal or insect| - | atleast one animal or insect's  walking mimicry | 
 |8. What age group of children can handle it ?| children between the age of 10-13 can use it| user friendly | - | - |
 |9. what is the body of the bot made of?| light weighted metal and plastic| -| - | light weighted |
