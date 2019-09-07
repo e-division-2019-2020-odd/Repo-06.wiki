@@ -13,12 +13,12 @@
 |1. What is the purpose of this walking bot? | to showcase in biology lab about how different animals and insects walk| it must be able to move| walking and movement|
 |2. How many legs must the bot have?| 4-6 legs| - |  -  | minimum 4-6 legs|
 |3. How much does the bot weigh?| around 3 kg | it must be light weighted |  -  | not more than 3-4 kg |
-|4. How much will the bot cost?| around 3000-5000 Rs| - |  -  | the cost must be reasonable |
+|4. How much will the bot cost?| around 3000 Rs| - |  -  | the cost must be reasonable |
 |5. How long does the battery last?| 4-5 hours| easily chargeable | efficient | long lasting battery |
 |6. how big should the bot be?| maximum 1*1*1 foot| - | - | it must be small in size and compatible |
 |7. how many different types of walking mechanisms should the bot exhibit?| like insects or animals | must be able to walk like animal or insect| - | atleast one animal or insect's  walking mimicry | 
-|8. What age group of children can handle it ?| children between the age of 5-10 can use it|  
-|9. what is the body of the bot made of?| light weight metal and plastic|
+|8. What age group of children can handle it ?| children between the age of 10-13 can use it| user friendly | - | - |
+|9. what is the body of the bot made of?| light weighted metal and plastic| -| - | light weighted |
 |10. how will the bot be able to interact with the kids?| kids will be able to interact with it with the help of buttons |
 |11. what learning is expected for children?| about diversity in the way the bones are arranged for walking|
 |12. what different movements can the bot do?| move forward and backward|
