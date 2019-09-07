@@ -57,14 +57,35 @@ Priority among various objectives is set through a technique called Pair wise co
 |            |  
 
 Rank the objectives in order of decreasing value of importance and the list is 
-1.
-2.
-3.
-4.
-5.
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
  
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 The problem definition is formulated as follows :
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 The problem definition is formulated as follows 
+
+Problem definition version 1.1
+(Prioritized objectives in statements)
 
 
+1.3 Identify constraints 
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
 
+Problem definition version 1.2
+(Prioritize objectives and constraints in statements)
+
+1.3 Establish functions
+|1.|
+|2.|
+|3.|
+|4.|
+|5.|
+
+Problem definition version 1.3
+(Prioritize objectives, functions and constraints in statements)
 
