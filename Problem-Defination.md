@@ -52,18 +52,19 @@ Priority among various objectives is set through a technique called Pair wise co
 | Objectives | safety   | cost efficient |  user friendly  |  less space  | battery efficiency | score |
 | ---------- | -------- | -------------- | --------------- | ------------ | ------------------ | ----- |
 | safety |***| 1 | 0 | 1 | 1 | 3 |
-| cost efficient | 0 | *** | 0 | 1 | 0 | 1 |
-| user friendly | 1 | 1 | *** | 0 | 1 | 3 |
+| cost efficient | 0 | *** | 1 | 1 | 0 | 2 |
+| user friendly | 1 | 0 | *** | 0 | 1 | 2 |
 | less space | 0 | 0 | 1 | *** | 1 | 2 |
 | battery efficiency | 0 | 1 | 0 | 0 | *** | 1 |
 
 |Rank the objectives in order of decreasing value of importance and the list is:|
 | ----------------------------------------------------------------------------- |
-|1.|
-|2.|
-|3.|
-|4.|
-|5.|
+|1. the bot must not malfunction due to electrical short circuits|
+|2. the bot must be made safe (use of safe metal and plastic)|
+|3. the bot must be affordable (less initial cost, low maintenance|
+|4. the bot must be user friendly (easy to use, easy to carry)|
+|5. the bot must not occupy a lot of space|
+|6. the bot must have a good battery backup (easily chargeable)|
  
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 The problem definition is formulated as follows 
 
