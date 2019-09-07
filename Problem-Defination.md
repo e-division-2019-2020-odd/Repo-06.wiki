@@ -28,11 +28,11 @@
 
 |Observation and from lit.survey| Requirements |
 | ----------------------------- | ------------ |
-|1. Based on the weight of other bots and the weight that a child can easily carry| the bot's weight must not exceed 1.5 - 2 kg | 
-|2. a child can identify the movements of different animals and insects| bot is most suitable for the children of age group 10-15|
+|1. Based on the weight of other bots and the weight that a student can easily carry| the bot's weight must not exceed 1.5 - 2 kg | 
+|2. a student can identify the movements of different animals and insects| the bot is most suitable for students of age group 10-15|
 |3. based on the cost of competing products in the market| cost of the bot is around 3000 Rs|
-|4. at the age of |
-|5.|
+|4. at the age of 13 the students will be able to recognize different bone mechanisms of animals| the bot must include diversity in the way the bones are arranged for walking |
+|5. students may not handle the bot delicately| materials used must be safe and student friendly |
 
 ## 1.1 Clients objectives
  
