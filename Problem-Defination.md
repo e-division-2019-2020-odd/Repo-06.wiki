@@ -49,13 +49,13 @@
 
 Priority among various objectives is set through a technique called Pair wise comparison chart (PCC)
 
-| Objectives |          |          |          |          |
+| Objectives | safety   | cost efficient |  user friendly  |  less space  | battery efficiency |
 | ---------- | -------- | -------- | -------- | -------- |
-|            |
-|            |
-|            |
-|            |
-|            |  
+|  safety         |
+|  cost efficient |
+|  user friendly  |
+|  less space     |
+| battery efficiency|  
 
 |Rank the objectives in order of decreasing value of importance and the list is:|
 | ----------------------------------------------------------------------------- |
