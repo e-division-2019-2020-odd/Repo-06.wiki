@@ -80,12 +80,9 @@ Based on the information gathered through interaction with client, initial surve
 
 |Sl No.| Problem definition version 1.3: Establish functions|
 | ---- | -------------------------------------------------- |
-|1.|
+|1.| 
 |2.|
 |3.|
 |4.|
 |5.|
-
-
-(Prioritize objectives, functions and constraints in statements)
 
