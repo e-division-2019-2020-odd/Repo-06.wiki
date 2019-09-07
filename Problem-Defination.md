@@ -78,17 +78,14 @@ Based on the information gathered through interaction with client, initial surve
 |6.| The bot must be able to mimic the gait of at least one animal or insect|
 |7.| The bot must be light weighted and easy to handle|
 
-Problem definition version 1.2
-(Prioritize objectives and constraints in statements)
-
-|1.3 Establish functions|
-| --------------------- |
+|Sl No.| Problem definition version 1.3: Establish functions|
+| ---- | -------------------------------------------------- |
 |1.|
 |2.|
 |3.|
 |4.|
 |5.|
 
-Problem definition version 1.3
+
 (Prioritize objectives, functions and constraints in statements)
 
