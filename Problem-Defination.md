@@ -80,8 +80,8 @@ Based on the information gathered through interaction with client, initial surve
 
 |Sl No.| Problem definition version 1.3: Establish functions|
 | ---- | -------------------------------------------------- |
-|1.| 
-|2.|
+|1.| The bot must be able to move forward and backward |
+|2.| The bot works efficiently with good battery backup|
 |3.|
 |4.|
 |5.|
