@@ -17,7 +17,8 @@ Large payload
 Maintenance issue: leaking
 Pneumatic
 Inexpensive and simple, but cannot be precisely controlled
-Classification of Robotic Manipulators
+
+### Classification of Robotic Manipulators
 Arm Geometry (Joints)
 Serial link robots
 Articulated (RRR)
@@ -29,6 +30,34 @@ Parallel robot
 Closed chain
 R: Revolute
 P: Prismatic
+
+### Number of joints determines the number of DOFs.
+6 joints = 6 DOFs
+J1: waist
+J2: shoulder
+J3: elbow
+J4: wrist rotation
+J5: wrist bend
+J6: Flange rotation
+
+### Properties of Manipulators
+The most important considerations for the application of an industrial robot are:
+Manipulator performance
+System integration
+Reconfigurability/modularity
+Manipulator performance is defined as:
+Reach (size of workspace), and dexterity (angular displacement of individual joints). Some robots can have unusable workspace due to dead-zones, singular poses, wrist-wrap poses.
+Payload (weight that can be carried). Inertial loading for rotational wrist axes can be specified for extreme velocity and reach conditions.
+Quickness (how fast it can move). Critical in determining robot throughput but rarely specified. Maximum speeds of joints are usually specified, but average speeds while carrying payloads in a working cycle is of interest.
+Duty-cycle (how fast it can repeat motions without breaking down).
+
+### Mobile Robots Combination of various physical (hardware) and computational (software) components 
+A collection of subsystems: 
+–Locomotion: how the robot moves through its environment 
+–Sensing: how the robot measures properties of itself and its environment 
+–Control: how the robot generate physical actions 
+–Reasoning: how the robot maps measurements into actions 
+–Communication: how the robots communicate with each other or with an outside operator
 
 
 
