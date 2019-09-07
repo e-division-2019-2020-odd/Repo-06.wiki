@@ -18,7 +18,7 @@
 |6. how big should the bot be?| maximum 1x1x1 foot| compatible | - | it must be small in size |
 |7. how many different types of walking mechanisms should the bot exhibit?| like insects or animals | must be able to walk like animal or insect| - | at least one animal or insect's  walking mimicry | 
 |8. What age group of children can handle it ?| children between the age of 10-15 can use it| user friendly | - | - |
-|9. what is the body of the bot made of?| light weighted metal and plastic| -| - | light weighted |
+|9. what is the body of the bot made of?| light weighted metal and plastic| easy to carry | - | light weighted |
 |10. what learning is expected for children?| about diversity in the way the bones are arranged for walking| learning reference| - | -|
 |11. what different movements can the bot do?| move forward and backward| able to move in different directions | - | at least forward and backward | 
  
@@ -68,13 +68,15 @@ Based on the information gathered through interaction with client, initial surve
 |6. the bot must have a good battery backup (easily chargeable)|
  
 
-| sl No. | 1.3 Identify constraints |
-| -------| ------------------------ |
+| sl No. | problem defination version 1.2: Identify constraints |
+| -------| ---------------------------------------------------- |
 |1.| The bot must have a minimum of 4 legs|
 |2.| The bot must not weigh more than 2 kg|
-|3.| the bot must be cost efficient|
-|4.|
-|5.|
+|3.| The bot must be cost efficient|
+|4.| The bot must have a long lasting battery|
+|5.| The bot must be small in size|
+|6.| The bot must be able to mimic the gait of at least one animal or insect|
+|7.| The bot must be light weighted and easy to handle|
 
 Problem definition version 1.2
 (Prioritize objectives and constraints in statements)
