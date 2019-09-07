@@ -8,5 +8,5 @@
 | ----- | ---- |
 |1.| Clavita |
 |2.| Shreya Kalburgi|
-|3.| Rahul |
+|3.| Rahul Nayak |
 |4.| Manjunathgouda patil|
