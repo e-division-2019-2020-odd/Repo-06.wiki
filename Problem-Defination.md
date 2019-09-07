@@ -57,8 +57,8 @@ Priority among various objectives is set through a technique called Pair wise co
 | less space | 0 | 0 | 1 | *** | 1 | 2 |
 | battery efficiency | 0 | 1 | 0 | 0 | *** | 1 |
 
-|Rank the objectives in order of decreasing value of importance and the list is:|
-| ----------------------------------------------------------------------------- |
+|Rank the objectives in order of decreasing value of importance and the list is: Problem definition version 1.1|
+| -------------------------------------------------------------------------------------------------------------|
 |1. the bot must not malfunction due to electrical short circuits|
 |2. the bot must be made safe (use of safe metal and plastic)|
 |3. the bot must be affordable (less initial cost, low maintenance|
@@ -69,8 +69,7 @@ Priority among various objectives is set through a technique called Pair wise co
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 The problem definition is formulated as follows 
 
 
-Problem definition version 1.1
-(Prioritized objectives in statements)
+
 
 
 
