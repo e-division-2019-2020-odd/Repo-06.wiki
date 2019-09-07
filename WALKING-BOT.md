@@ -62,6 +62,25 @@ Locomotion — the process of causing an robot to move. –In order to produce m
 Kinematics – study of the mathematics of motion without considering the forces that affect the motion. –Deals with the geometric relationships that govern the system –Deals with the relationship between control parameters and the behavior of a system. 
 Dynamics – study of motion in which these forces are modeled –Deals with the relationship between force and motions.
 
+### Locomotion 
+First, any robot needs to be stable (i.e., not wobble and fall over easily). There are two kinds of stability: –static and –dynamic. A statically stable robot can stand still without falling over. difficultThis is a useful feature, but a difficult one to achieve: – it requires that there be enough legs/wheels on the robot to provide sufficient static points of support.
+
+### Control of a Walking Robot
+3 things that control must consider for walking:
+Gait: the sequence of leg movements
+Foot placement
+Body movement for supporting legs
+Leg control patterns
+Legs have 2 major states:
+Stance: On the ground
+Fly: In the air moving to a new position
+Fly state has 3 major components:
+Lift phase: leaving the ground
+Transfer: moving to a new position
+Landing: smooth placement on the ground
+More DOF for the legs means
+Smoother movement, but
+Increasingly complex controls
 
 
 
@@ -72,27 +91,8 @@ Dynamics – study of motion in which these forces are modeled –Deals with the
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-https://slideplayer.com/slide/7361998/
-http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
-https://slideplayer.com/slide/4894749/
+### resources
+1. https://slideplayer.com/slide/7361998/
+1. http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
+1. https://slideplayer.com/slide/4894749/
 
