@@ -58,7 +58,9 @@ A collection of subsystems:
 –Control: how the robot generate physical actions 
 –Reasoning: how the robot maps measurements into actions 
 –Communication: how the robots communicate with each other or with an outside operator
-
+Locomotion — the process of causing an robot to move. –In order to produce motion, forces must be applied to the robot –Motor output, payload 
+Kinematics – study of the mathematics of motion without considering the forces that affect the motion. –Deals with the geometric relationships that govern the system –Deals with the relationship between control parameters and the behavior of a system. 
+Dynamics – study of motion in which these forces are modeled –Deals with the relationship between force and motions.
 
 
 
@@ -92,4 +94,5 @@ A collection of subsystems:
 
 https://slideplayer.com/slide/7361998/
 http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
+https://slideplayer.com/slide/4894749/
 
