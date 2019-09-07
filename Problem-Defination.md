@@ -38,9 +38,9 @@
  
 |Sr no | Objectives |
 | ---- | ---------- |
-|1. the bot must be made safe (use of safe metal and plastic)|
-|2. the bot must not malfunction due to electrical short circuits|
-|3. the bot must be affordable|
+|1.| the bot must be made safe (use of safe metal and plastic)|
+|2.| the bot must not malfunction due to electrical short circuits|
+|3.| the bot must be affordable|
 |4.|
 |5.|
 
