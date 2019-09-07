@@ -58,19 +58,21 @@ Following Was The Information Obtained Through Basic Research And Customer Inter
 ### Based On The Information Gathered Through Interaction With Client, Initial Survey And Completing Phase 
 ## 1.1 The Problem Definition Is Formulated As Follows 
 
-| Problem Definition Version 1.1 |
-| -------------------------------|
-|1. The bot must not malfunction due to electrical short circuits|
-|2. The bot must be made safe (use of safe metal and plastic)|
-|3. The bot must be affordable (less initial cost, low maintenance|
-|4. The bot must be user friendly (easy to use, easy to carry)|
-|5. The bot must have a good battery backup (easily chargeable)|
-|6. The bot must occupy less space|
+## Problem Definition Version 1.1
+
+|Sr.No| Identify Objectives |
+| --- | ------------------- |
+|1.| The bot must not malfunction due to electrical short circuits|
+|2.|The bot must be made safe (Use of safe metal and plastic)|
+|3.| The bot must be affordable (Less initial cost, low maintenance|
+|4.|The bot must be user friendly (Easy to use, easy to carry)|
+|5.| The bot must have a good battery backup (Easily chargeable)|
+|6.|The bot must occupy less space|
  
 ## Problem Definition Version 1.2
 
 | Sr No. | Identify Constraints |
-| -------| ---------------------------------------------------- |
+| ------ | -------------------- |
 |1.| The bot must have a minimum of 4 legs|
 |2.| The bot must not weigh more than 2 kg|
 |3.| The bot must be cost efficient|
@@ -82,8 +84,8 @@ Following Was The Information Obtained Through Basic Research And Customer Inter
 
 ## Problem Definition Version 1.3
 
-|Sr No.|  Establish Functions|
-| ---- | -------------------------------------------------- |
+|Sr No.| Identify Functions|
+| ---- | ----------------- |
 |1.| The bot must be able to move forward and backward |
 |2.| The bot works efficiently with good battery backup|
 |3.| The bot is be able to mimic the gait of one animal or insect
