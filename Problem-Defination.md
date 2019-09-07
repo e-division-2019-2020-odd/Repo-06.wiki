@@ -55,7 +55,7 @@ Priority among various objectives is set through a technique called Pair wise co
 | cost efficient |
 | user friendly |
 | less space |
-| battery efficiency |  
+| battery efficiency | 
 
 |Rank the objectives in order of decreasing value of importance and the list is:|
 | ----------------------------------------------------------------------------- |
