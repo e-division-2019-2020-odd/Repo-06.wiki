@@ -68,11 +68,11 @@ Based on the information gathered through interaction with client, initial surve
 |6. the bot must have a good battery backup (easily chargeable)|
  
 
-| 1.3 Identify constraints |
-| ------------------------ |
-|1. It must have a minimum of 4 legs|
-|2.|
-|3.|
+| sl No. | 1.3 Identify constraints |
+| -------| ------------------------ |
+|1.| The bot must have a minimum of 4 legs|
+|2.| The bot must not weigh more than 2 kg|
+|3.| the bot must be cost efficient|
 |4.|
 |5.|
 
