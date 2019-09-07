@@ -1,1 +1,2 @@
-Bot
+|Sl.No| Components or parts used |
+| --- | ------------------------ |
