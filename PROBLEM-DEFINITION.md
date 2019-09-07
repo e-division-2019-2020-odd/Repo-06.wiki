@@ -78,7 +78,10 @@ Based On The Information Gathered Through Interaction With Client, Initial Surve
 |6.| The bot must be able to mimic the gait of at least one animal or insect|
 |7.| The bot must be light weighted and easy to handle|
 
-|Sr No.| Problem Definition Version 1.3: Establish Functions|
+
+
+
+|Sr No.|  Establish Functions|
 | ---- | -------------------------------------------------- |
 |1.| The bot must be able to move forward and backward |
 |2.| The bot works efficiently with good battery backup|
