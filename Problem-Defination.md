@@ -24,7 +24,7 @@
  
 Following was the information obtained through basic research and customer interaction:
 
-| Observation and from lit.survey | Requirements |
+| Observation And From lit.Survey | Requirements |
 | ----------------------------- | ------------ |
 |1. Based on the weight of other bots and the weight that a student can easily carry| the bot's weight must not exceed 1.5 - 2 kg | 
 |2. A student can identify the movements of different animals and insects| the bot is most suitable for students of age group 10-15|
@@ -32,7 +32,7 @@ Following was the information obtained through basic research and customer inter
 |4. At the age of 13 the students will be able to recognize different bone mechanisms of animals| the bot must include diversity in the way the bones are arranged for walking |
 |5. Students may not handle the bot delicately| materials used must be safe and student friendly |
 
-## 1.1 Clients objectives
+## 1.1 Clients Objectives
  
 |Sr no | Objectives |
 | ---- | ---------- |
@@ -43,7 +43,7 @@ Following was the information obtained through basic research and customer inter
 |5.| The bot must not occupy a lot of space|
 |6.| The bot must have a good battery backup (easily chargeable)|
 
-## 1.2 Prioritize the identified design objectives 
+## 1.2 Prioritize The Identified Design Objectives 
 
 Priority among various objectives is set through a technique called Pair wise comparison chart (PCC)
 
@@ -56,9 +56,9 @@ Priority among various objectives is set through a technique called Pair wise co
 | Battery efficiency | 0 | 1 | 0 | 1 | *** | 2 |
 
 Based on the information gathered through interaction with client, initial survey and completing phase 
-1.1 The problem definition is formulated as follows 
+1.1 The Problem Definition Is Formulated As Follows 
 
-| Problem definition version 1.1 |
+| Problem Definition Version 1.1 |
 | -------------------------------|
 |1. The bot must not malfunction due to electrical short circuits|
 |2. The bot must be made safe (use of safe metal and plastic)|
@@ -68,7 +68,7 @@ Based on the information gathered through interaction with client, initial surve
 |6. The bot must occupy less space|
  
 
-| Sr No. | problem definition version 1.2: Identify constraints |
+| Sr No. | Problem Definition Version 1.2: Identify Constraints |
 | -------| ---------------------------------------------------- |
 |1.| The bot must have a minimum of 4 legs|
 |2.| The bot must not weigh more than 2 kg|
@@ -78,7 +78,7 @@ Based on the information gathered through interaction with client, initial surve
 |6.| The bot must be able to mimic the gait of at least one animal or insect|
 |7.| The bot must be light weighted and easy to handle|
 
-|Sr No.| Problem definition version 1.3: Establish functions|
+|Sr No.| Problem Definition Version 1.3: Establish Functions|
 | ---- | -------------------------------------------------- |
 |1.| The bot must be able to move forward and backward |
 |2.| The bot works efficiently with good battery backup|
