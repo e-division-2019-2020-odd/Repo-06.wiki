@@ -22,7 +22,7 @@
 |10. What learning is expected for children?| About diversity in the way the bones are arranged for walking| Learning Reference| - | -|
 |11. What different movements can the bot do?| Move forward and backward| Able to move in different directions | - | At least forward and backward | 
  
-Following Was The Information Obtained Through Basic Research And Customer Interaction:
+### Following Was The Information Obtained Through Basic Research And Customer Interaction:
 
 | Observation And From lit.Survey | Requirements |
 | ----------------------------- | ------------ |
@@ -45,7 +45,7 @@ Following Was The Information Obtained Through Basic Research And Customer Inter
 
 ## 1.2 Prioritize The Identified Design Objectives 
 
-## Priority Among Various Objectives Is Set Through A Technique Called Pair Wise Comparison Chart (PCC)
+###  Priority Among Various Objectives Is Set Through A Technique Called Pair Wise Comparison Chart (PCC)
 
 | Objectives | Safety   | Cost Efficient |  User Friendly  |  Less Space  | Battery Efficiency | Score |
 | ---------- | -------- | -------------- | --------------- | ------------ | ------------------ | ----- |
