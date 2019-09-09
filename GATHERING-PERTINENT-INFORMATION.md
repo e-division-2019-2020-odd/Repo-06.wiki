@@ -29,7 +29,7 @@ It might cost upto Rs 3800
 * Now since we are using a super capacitor to power the insect bot, we will use 2 AA batteries to power
 
 
-
+![](https://cdn.instructables.com/FMJ/401G/IC6IDQN3/FMJ401GIC6IDQN3.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
 ![](https://cdn.instructables.com/FBA/OWYL/QNCEP27TLGI/FBAOWYLQNCEP27TLGI.LARGE.jpg?auto=webp&fit=bounds)
 
