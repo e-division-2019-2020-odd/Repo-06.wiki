@@ -14,11 +14,11 @@
 
 | Questions such as | Answer | Objective | Function | Constraints |
 | ----------------- | ------ | --------- | -------- | ----------- |
-|1. What is the purpose of this walking bot? | To showcase in biology lab about how different animals and insects walk| It must be able to move| walking and movement| - |
-|2. How many legs must the bot have?| It must have 4-6 legs| 4-6 legs |  -  | Minimum 4 legs|
-|3. How much does the bot weigh?| Around 1.5 - 2 kg| It must be light weighted |  -  | Not more than 2 kg |
-|4. How much will the bot cost?| Around 3000 Rs| - |  -  | The cost must be reasonable |
-|5. How long does the battery last?| 4-5 hours| Easily chargeable | Efficient | Long lasting battery |
+|1. What is the purpose of this walking bot? | To showcase in biology lab about how different animals and insects walk| ** | ** | - |
+|2. How many legs must the bot have?| It must have 4 legs| ** |  -  | **|
+|3. How much does the bot weigh?| Around 1.5 - 2 kg| ** |  -  | ** |
+|4. How much will the bot cost?| Around 3000 Rs| - |  -  | ** |
+|5. How long does the battery last?| 4-5 hours| ** | - | ** |
 |6. How big should the bot be?| Maximum 1x1x1 foot| Compatible | - | It must be small in size |
 |7. How many different types of walking mechanisms should the bot exhibit?| Like insects or animals | Must be able to walk like animal or insect| - | At least one animal or insect's  walking mimicry | 
 |8. What age group of children can handle it ?| Children between the age of 10-15 can use it| User friendly | - | - |
