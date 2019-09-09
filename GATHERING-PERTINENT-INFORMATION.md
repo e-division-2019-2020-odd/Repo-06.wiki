@@ -1,4 +1,4 @@
-# WALKING BOT-
+WALKING BOT-
 
 * Legged robots are a type of mobile robot, which use articulated limbs, such as leg mechanisms, to provide locomotion. They are more versatile than wheeled robots and can traverse many different terrains, though these advantages require increased complexity and power consumption. Legged robots often imitate legged animals, such as humans or insects, in an example of biomimicry.
 * To achieve statically stable walking a robot must have a minimum number of four legs, because during walking at least one leg is in the air. Statically stable walking means that all robots' motion can be stopped at every moment in the gait cycle without overturning.
@@ -23,4 +23,4 @@ https://www.youtube.com/watch?v=LB8VLnVpoPY&feature=youtu.be
 
 
 
-https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-39-49-893_com.google.android.youtube.png?raw=true
+![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-40-02-204_com.google.android.youtube.png?raw=true)
