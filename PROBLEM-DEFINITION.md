@@ -1,14 +1,14 @@
 # TEMPLATE FOR PROBLEM SOLVING DEFINITION 
 
 
-# Designer: Clavita Rodrigues
-            Shreya Kalburgi
-            Rahul Nayak             
-            Manjunathgouda Patil
+###  Designer:  * Clavita Rodrigues 
+* ###              Shreya Kalburgi
+* ###              Rahul Nayak 
+* ###              Manjunathgouda Patil
 
-# Client : Jyoti Gadag
+### # Client : Jyoti Gadag
 
-# User : school laboratory 
+### # User : school laboratory 
 
 
 | Questions such as | Answer | Objective | Function | Constraints |
