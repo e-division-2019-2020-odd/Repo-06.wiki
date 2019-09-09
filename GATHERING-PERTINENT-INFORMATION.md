@@ -16,7 +16,7 @@ WALKING BOT-
 |3.|Micro Servo|It is tiny and lightweight with high output power. This servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. | https://goo.gl/HyaBLC|
 |4.|18650 Batteries|The 18650 (18mm by 65mm) battery is a size classification of lithium-ion batteries. 
 |5.| Holder|A battery holder is one or more compartments or chambers for holding a battery. For dry cells, the holder must also make electrical contact with the battery terminals.|
-|5.|Printer| |  http://bit.ly/2mMOFVI|
+|5.|3D Printer| 3D printing or is a process of making three dimensional solid objects from a digital file. 3D printing is cutting out / hollowing out a piece of metal or plastic with for instance a milling machine.|  http://bit.ly/2mMOFVI|
 |6.|STL Files| |  http://bit.ly/2wdEbmO|
 |7.|Arduino Files| |http://bit.ly/2vXeJ5I|
 |8.|
