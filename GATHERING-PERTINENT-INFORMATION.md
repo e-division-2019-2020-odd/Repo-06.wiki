@@ -5,6 +5,7 @@ WALKING BOT-
 * Manipulator performance is defined as:
 * Reach (size of workspace), and dexterity (angular displacement of individual joints).
 * Payload (weight that can be carried).
+* Quickness (how fast it can move).
 
 
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
