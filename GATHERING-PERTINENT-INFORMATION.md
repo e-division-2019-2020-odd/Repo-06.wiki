@@ -7,6 +7,7 @@
 * Payload (weight that can be carried).
 * Quickness (how fast it can move).
 * Duty-cycle (how fast it can repeat motions without breaking down).
+* Calculate cost estimation of the existing solution - it might cost upto Rs 3800
 
 
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
