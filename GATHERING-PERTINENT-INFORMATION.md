@@ -33,10 +33,6 @@ It might cost upto Rs 3800
 
 ![](https://cdn.instructables.com/FBA/OWYL/QNCEP27TLGI/FBAOWYLQNCEP27TLGI.LARGE.jpg?auto=webp&fit=bounds)
 
-
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-44-37-224_com.google.android.youtube.png?raw=true)
-
-
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-45-32-559_com.google.android.youtube.png?raw=true)
 
 
