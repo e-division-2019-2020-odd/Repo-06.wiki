@@ -23,7 +23,6 @@
 |7. How many different types of walking mechanisms should the bot exhibit?| Like insects or animals | **| - | ** | 
 |8. What age group of children can handle it ?| Children between the age of 10-15 can use it| ** | - | - |
 |9. What learning is expected for children?| About diversity in the way the bones are arranged for walking| ** | - | -|
-|10. What different movements can the bot do?| Move forward and backward| ** | - | ** | 
  
 ### Following Was The Information Obtained Through Basic Research And Customer Interaction:
 
