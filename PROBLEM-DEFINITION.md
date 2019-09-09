@@ -19,12 +19,11 @@
 |3. How much does the bot weigh?| Around 1.5 - 2 kg| ** |  -  | ** |
 |4. How much will the bot cost?| Around 3000 Rs| - |  -  | ** |
 |5. How long does the battery last?| 4-5 hours| ** | - | ** |
-|6. How big should the bot be?| Maximum 1x1x1 foot| Compatible | - | It must be small in size |
-|7. How many different types of walking mechanisms should the bot exhibit?| Like insects or animals | Must be able to walk like animal or insect| - | At least one animal or insect's  walking mimicry | 
-|8. What age group of children can handle it ?| Children between the age of 10-15 can use it| User friendly | - | - |
-|9. What is the body of the bot made of?| Light weighted metal and plastic| Easy to carry | - | Light weighted |
-|10. What learning is expected for children?| About diversity in the way the bones are arranged for walking| Learning Reference| - | -|
-|11. What different movements can the bot do?| Move forward and backward| Able to move in different directions | - | At least forward and backward | 
+|6. How big should the bot be?| Maximum 1x1x1 foot| ** | - | ** |
+|7. How many different types of walking mechanisms should the bot exhibit?| Like insects or animals | **| - | ** | 
+|8. What age group of children can handle it ?| Children between the age of 10-15 can use it| ** | - | - |
+|9. What learning is expected for children?| About diversity in the way the bones are arranged for walking| ** | - | -|
+|10. What different movements can the bot do?| Move forward and backward| ** | - | ** | 
  
 ### Following Was The Information Obtained Through Basic Research And Customer Interaction:
 
