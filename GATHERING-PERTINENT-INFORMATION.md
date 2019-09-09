@@ -6,6 +6,8 @@
 * The bot must have a good battery backup (Easily chargeable)
 * The bot must occupy less space
 
+
+
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
 | --- | ------------------------------------------------- | -------------------------------------- | ----- |
 |1.|Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.| https://goo.gl/CZFmXt |
@@ -17,7 +19,8 @@
 |7.|STL Files| STL (an abbreviation of "stereolithography") is a file format native to the stereolithography CAD software created by 3D Systems.it is widely used for rapid prototyping, 3D printing and computer-aided manufacturing.|  http://bit.ly/2wdEbmO|
 |8.|Arduino Files| Allows you to manage sketches with more than one file . These can be normal Arduino code files (no visible extension), C files (.c extension), C++ files (.cpp), or header files (.h).|http://bit.ly/2vXeJ5I|
 
-* Calculate cost estimation of the existing solution - it might cost upto Rs 3800
+###  Calculate cost estimation of the existing solution 
+It might cost upto Rs 3800
 
 
 
@@ -25,8 +28,8 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-40-15-617_com.google.android.youtube.png?raw=true)
 
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-40-45-246_com.google.android.youtube.png?raw=true)
 
+![](https://cdn.instructables.com/FBA/OWYL/QNCEP27TLGI/FBAOWYLQNCEP27TLGI.LARGE.jpg?auto=webp&fit=bounds)
 
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-42-05-275_com.google.android.youtube.png?raw=true)
