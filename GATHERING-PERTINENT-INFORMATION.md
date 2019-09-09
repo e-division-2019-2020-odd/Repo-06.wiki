@@ -4,6 +4,7 @@ WALKING BOT-
 * To achieve statically stable walking a robot must have a minimum number of four legs, because during walking at least one leg is in the air. Statically stable walking means that all robots' motion can be stopped at every moment in the gait cycle without overturning.
 * Manipulator performance is defined as:
 * Reach (size of workspace), and dexterity (angular displacement of individual joints).
+* Payload (weight that can be carried).
 
 
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
