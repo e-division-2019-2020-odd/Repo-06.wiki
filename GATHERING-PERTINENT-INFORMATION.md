@@ -14,7 +14,7 @@ WALKING BOT-
 |1.|Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.| https://goo.gl/CZFmXt |
 |2.|Microcontroller Development Board|	it is used to develop basic level applications, Such as Data acquisition systems, automatic light intensity control system, industrial temperature control systems etc.| https://goo.gl/xdtLZx|
 |3.|Micro Servo|It is tiny and lightweight with high output power. This servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. | https://goo.gl/HyaBLC|
-|4.|18650 Batteries|
+|4.|18650 Batteries|The 18650 (18mm by 65mm) battery is a size classification of lithium-ion batteries. 
 |5.| Holder|
 |5.|Printer| |  http://bit.ly/2mMOFVI|
 |6.|STL Files| |  http://bit.ly/2wdEbmO|
@@ -52,5 +52,3 @@ https://www.youtube.com/watch?v=LB8VLnVpoPY&feature=youtu.be
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-43-22-469_com.google.android.youtube.png?raw=true)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-45-37-318_com.google.android.youtube.png?raw=true)
-
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-45-32-559_com.google.android.youtube.png?raw=true)
