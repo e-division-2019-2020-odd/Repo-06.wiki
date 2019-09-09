@@ -7,7 +7,7 @@ WALKING BOT-
 
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
 | --- | ------------------------------------------------- | -------------------------------------- | ----- |
-|1.|Arduino| | https://goo.gl/CZFmXt |
+|1.|Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.| https://goo.gl/CZFmXt |
 |2.|Microcontroller Development Board| | https://goo.gl/xdtLZx|
 |3.|Micro Servo| | https://goo.gl/HyaBLC|
 |4.|18650 Batteries and Holder|
@@ -26,5 +26,3 @@ https://www.youtube.com/watch?v=LB8VLnVpoPY&feature=youtu.be
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-40-02-204_com.google.android.youtube.png?raw=true)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-40-15-617_com.google.android.youtube.png?raw=true)
-
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Screenshot_2019-09-08-21-40-18-734_com.google.android.youtube.png?raw=true)
