@@ -1,7 +1,8 @@
 # TEMPLATE FOR PROBLEM SOLVING DEFINITION 
 
 
-###  Designer:  * Clavita Rodrigues 
+###  Designer:  
+* ### Clavita Rodrigues 
 * ###              Shreya Kalburgi
 * ###              Rahul Nayak 
 * ###              Manjunathgouda Patil
