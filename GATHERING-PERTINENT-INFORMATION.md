@@ -1,10 +1,10 @@
 
-|1.| The bot must not malfunction due to electrical short circuits|
-|2.|The bot must be made safe (Use of safe metal and plastic)|
-|3.| The bot must be affordable (Less initial cost, low maintenance|
-|4.|The bot must be user friendly (Easy to use, easy to carry)|
-|5.| The bot must have a good battery backup (Easily chargeable)|
-|6.|The bot must occupy less space|
+The bot must not malfunction due to electrical short circuits|
+The bot must be made safe (Use of safe metal and plastic)|
+The bot must be affordable (Less initial cost, low maintenance|
+The bot must be user friendly (Easy to use, easy to carry)|
+The bot must have a good battery backup (Easily chargeable)|
+The bot must occupy less space|
 
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
 | --- | ------------------------------------------------- | -------------------------------------- | ----- |
