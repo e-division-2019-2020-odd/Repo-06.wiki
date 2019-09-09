@@ -26,6 +26,14 @@ Manipulator performance is defined as:
 * Quickness (how fast it can move).
 * Duty-cycle (how fast it can repeat motions without breaking down).
 
+## Need statements
+* The bot must not malfunction due to electrical short circuits
+* The bot must be made safe (Use of safe metal and plastic)
+* The bot must be affordable (Less initial cost, low maintenance
+* The bot must be user friendly (Easy to use, easy to carry)
+* The bot must have a good battery backup (Easily chargeable)
+* The bot must occupy less space
+
 
 
 ### resources
