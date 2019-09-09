@@ -26,6 +26,7 @@ Manipulator performance is defined as:
 * Quickness (how fast it can move).
 * Duty-cycle (how fast it can repeat motions without breaking down).
 
+The insect bot uses a vibration motor as its head, which is powered by a capacitor as its abdomen, which I salvaged from an old toy plane, with specification - 2.8V 5F.
 
 
 
