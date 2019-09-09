@@ -8,7 +8,7 @@ WALKING BOT-
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
 | --- | ------------------------------------------------- | -------------------------------------- | ----- |
 |1.|Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.| https://goo.gl/CZFmXt |
-|2.|Microcontroller Development Board| | https://goo.gl/xdtLZx|
+|2.|Microcontroller Development Board|	controller is used to develop basic level applications, Such as Data acquisition systems, automatic light intensity control system, industrial temperature control systems etc.| https://goo.gl/xdtLZx|
 |3.|Micro Servo| | https://goo.gl/HyaBLC|
 |4.|18650 Batteries and Holder|
 |5.|Printer| |  http://bit.ly/2mMOFVI|
