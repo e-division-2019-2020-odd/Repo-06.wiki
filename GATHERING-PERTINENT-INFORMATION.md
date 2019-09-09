@@ -1,6 +1,5 @@
 
 
-
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
 | --- | ------------------------------------------------- | -------------------------------------- | ----- |
 |1.|Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.| https://goo.gl/CZFmXt |
@@ -11,6 +10,8 @@
 |6.|3D Printer| 3D printing or is a process of making three dimensional solid objects from a digital file. 3D printing is cutting out / hollowing out a piece of metal or plastic with for instance a milling machine.|  http://bit.ly/2mMOFVI|
 |7.|STL Files| STL (an abbreviation of "stereolithography") is a file format native to the stereolithography CAD software created by 3D Systems.it is widely used for rapid prototyping, 3D printing and computer-aided manufacturing.|  http://bit.ly/2wdEbmO|
 |8.|Arduino Files| Allows you to manage sketches with more than one file . These can be normal Arduino code files (no visible extension), C files (.c extension), C++ files (.cpp), or header files (.h).|http://bit.ly/2vXeJ5I|
+
+* Calculate cost estimation of the existing solution - it might cost upto Rs 3800
 
 
 resouce:
