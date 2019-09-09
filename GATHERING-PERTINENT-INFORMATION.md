@@ -6,6 +6,7 @@ WALKING BOT-
 * Reach (size of workspace), and dexterity (angular displacement of individual joints).
 * Payload (weight that can be carried).
 * Quickness (how fast it can move).
+* Duty-cycle (how fast it can repeat motions without breaking down).
 
 
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
