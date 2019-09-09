@@ -6,9 +6,9 @@
             Rahul Nayak             
             Manjunathgouda Patil
 
-# Client : 
+# Client : Jyoti Gadag
 
-# User : 
+# User : school laboratory 
 
 
 | Questions such as | Answer | Objective | Function | Constraints |
