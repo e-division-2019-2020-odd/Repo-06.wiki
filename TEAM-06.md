@@ -21,4 +21,11 @@
 * Payload (weight that can be carried).
 * Quickness (how fast it can move).
 * Duty-cycle (how fast it can repeat motions without breaking down).
-* Calculate cost estimation of the existing solution - it might cost upto Rs 3800
+
+
+
+
+### resources
+1. https://slideplayer.com/slide/7361998/
+1. http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
+1. https://slideplayer.com/slide/4894749/
