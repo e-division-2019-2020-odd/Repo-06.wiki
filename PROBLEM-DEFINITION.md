@@ -7,7 +7,7 @@
 * ###              Rahul Nayak 
 * ###              Manjunathgouda Patil
 
-### # Client : Jyoti Gadag
+### # Client : 
 
 ### # User : school laboratory 
 
