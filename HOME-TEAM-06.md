@@ -29,7 +29,14 @@ Manipulator performance is defined as:
 * Quickness (how fast it can move).
 * Duty-cycle (how fast it can repeat motions without breaking down).
 
-Our attempts to mimic animal motion have resulted in many technological advances that have revolutionized how manmade machines move through air, in water, and over land.  Despite numerous achievements, engineers and scientists have yet to closely replicate the grace and fluidity of animal movement. This suggests the biological world still has much in the way of suggestions for how to build, design, and program robotic systems whose locomotive capabilities will far outpace what is possible today. 
+Our attempts to mimic animal motion have resulted in many technological advances that have revolutionized how manmade machines move through air, in water, and over land.  Despite numerous achievements, engineers and scientists have yet to closely replicate the grace and fluidity of animal movement. This suggests the biological world still has much in the way of suggestions for how to build, design, and program robotic systems whose locomotive capabilities will far outpace what is possible today. In addition to novel designs and methods for constructing robot morphologies, biology also inspires us to design improved software to enable robots to better interact with complex environments. 
+
+The graceful and agile movements of animals are difficult to analyze and emulate
+because locomotion is the result of a complex interplay of many components: the central and
+peripheral nervous systems, the musculoskeletal system, and the environment. The goals of
+biorobotics are to take inspiration from biological principles to design robots that match the
+agility of animals, and to use robots as scientific tools to investigate animal adaptive behavior.
+and also used as physical models.
 
 
 ![](http://news.mit.edu/sites/mit.edu.newsoffice/files/styles/news_article_image_top_slideshow/public/images/2019/MIT-Mini-Cheetah-01_0.jpg?itok=9wf0KgPp)
@@ -42,3 +49,4 @@ Our attempts to mimic animal motion have resulted in many technological advances
 1. https://slideplayer.com/slide/7361998/
 1. http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
 1. https://slideplayer.com/slide/4894749/
+1. https://www.sciencemag.org/bioinspired-robots-examples-and-state-art
