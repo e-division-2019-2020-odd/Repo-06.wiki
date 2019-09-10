@@ -22,6 +22,8 @@ Legged robots are a type of mobile robot, which use articulated limbs, such as l
 
 To achieve statically stable walking a robot must have a minimum number of four legs, because during walking at least one leg is in the air. Statically stable walking means that all robots' motion can be stopped at every moment in the gait cycle without overturning.
 
+![](![](https://slideplayer.com/slide/10426926/35/images/11/Locomotion+Concepts%3A+Principles+Found+in+Nature.jpg))
+
 
 Manipulator performance is defined as:
 * Reach (size of workspace), and dexterity (angular displacement of individual joints).
