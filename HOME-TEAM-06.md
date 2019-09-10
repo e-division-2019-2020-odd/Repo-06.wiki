@@ -11,7 +11,7 @@
 |3.| Rahul Nayak |
 |4.| Manjunathgouda patil|
 
-## Need statements:
+## Need statement:
 A School is interested to showcase in its biology lab about how different animals, and insects walk. They desire that there must be at least 6-8 different walking bots so that the children can learn about diversity in the ways the bones are arranged for walking. Additionally, the children must also be able to interact with the bots and control their movements. Due to space constraints in the lab, the bots must be as small as possible.
 
 # INTRODUCTION
