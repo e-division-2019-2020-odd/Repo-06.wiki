@@ -36,7 +36,11 @@ because locomotion is the result of a complex interplay of many components: the 
 peripheral nervous systems, the musculoskeletal system, and the environment. The goals of
 biorobotics are to take inspiration from biological principles to design robots that match the
 agility of animals, and to use robots as scientific tools to investigate animal adaptive behavior.
-and also used as physical models.
+and also used as physical models.As a first approximation, animal locomotion is based on two key principles: the generation of
+periodic movements using muscles (which is quite different from the rotational movement of
+electromagnetic motors), and the generation of asymmetries in the interaction forces with the
+environment, such that periodic movements of muscles are transformed into a forward
+acceleration (as opposed to back-and-forth movements in place)
 
 
 ![](http://news.mit.edu/sites/mit.edu.newsoffice/files/styles/news_article_image_top_slideshow/public/images/2019/MIT-Mini-Cheetah-01_0.jpg?itok=9wf0KgPp)
@@ -45,6 +49,12 @@ and also used as physical models.
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Capture.PNG?raw=true)
 
+(A) RoboTuna (35). (B) Lamprey robot (39). (C) Salamandra robotica (19, 67). (D)
+Sandfish lizard robot (6). (E) StickyBot (56). (F) RHex (22, 54). (G) MIT Cheetah robot (8). (H) CheetahCub (10).
+(I) Cornell biped (74). (J) Miniature flapping wing robot (46). (K) Powered ankle–foot prosthesis controlled by a
+neuromuscular model (20). Permissions: (A) M. Triantafyllou; (B) IOP Publishing; (C, E, G, K) IEEE; (D) The
+Royal Society; (F, I, J) AAAS; (H) A. Sproewitz.
+
 
 
 ### resources
@@ -52,3 +62,4 @@ and also used as physical models.
 1. http://www2.cs.siu.edu/~hexmoor/classes/CS404-S09/RobotLocomotion.pdf
 1. https://slideplayer.com/slide/4894749/
 1. https://www.sciencemag.org/bioinspired-robots-examples-and-state-art
+1. https://pdfs.semanticscholar.org/cb34/756044660b3262ebc4587d116dd2ae034575.pdf
