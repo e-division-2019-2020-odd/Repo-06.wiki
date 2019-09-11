@@ -31,14 +31,17 @@ Manipulator performance is defined as:
 * Quickness (how fast it can move).
 * Duty-cycle (how fast it can repeat motions without breaking down).
 
-Our attempts to mimic animal motion have resulted in many technological advances that have revolutionized how manmade machines move through air, in water, and over land.  Despite numerous achievements, engineers and scientists have yet to closely replicate the grace and fluidity of animal movement. This suggests the biological world still has much in the way of suggestions for how to build, design, and program robotic systems whose locomotive capabilities will far outpace what is possible today. In addition to novel designs and methods for constructing robot morphologies, biology also inspires us to design improved software to enable robots to better interact with complex environments. 
+Our attempts to mimic animal motion have resulted in many technological advances that have revolutionized how manmade machines move through air, in water, and over land.  Despite numerous achievements, engineers and scientists have yet to closely replicate the grace and fluidity of animal movement. 
+
+This suggests the biological world still has much in the way of suggestions for how to build, design, and program robotic systems whose locomotive capabilities will far outpace what is possible today. In addition to novel designs and methods for constructing robot morphologies, biology also inspires us to design improved software to enable robots to better interact with complex environments. 
 
 The graceful and agile movements of animals are difficult to analyze and emulate
 because locomotion is the result of a complex interplay of many components: the central and
 peripheral nervous systems, the musculoskeletal system, and the environment. The goals of
 biorobotics are to take inspiration from biological principles to design robots that match the
-agility of animals, and to use robots as scientific tools to investigate animal adaptive behavior.
-and also used as physical models.As a first approximation, animal locomotion is based on two key principles: the generation of
+agility of animals, and to use robots as scientific tools to investigate animal adaptive behavior, and also used as physical models.
+
+As a first approximation, animal locomotion is based on two key principles: the generation of
 periodic movements using muscles (which is quite different from the rotational movement of
 electromagnetic motors), and the generation of asymmetries in the interaction forces with the
 environment, such that periodic movements of muscles are transformed into a forward
