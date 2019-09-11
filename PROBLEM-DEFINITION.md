@@ -3,9 +3,9 @@
 
 ###  Designer:  
 * ### Clavita Rodrigues 
-* ###              Shreya Kalburgi
-* ###              Rahul Nayak 
-* ###              Manjunathgouda Patil
+* ### Shreya Kalburgi
+* ### Rahul Nayak 
+* ### Manjunathgouda Patil
 
 ### # Client : 
 
@@ -73,7 +73,7 @@
  
 ## Problem Definition Version 1.2
 
-| Sr No. | Identify objectives and Constraints |
+| Sr No. | Identify Constraints |
 | ------ | -------------------- |
 |1.| The bot must have a minimum of 4 legs|
 |2.| The bot must not weigh more than 2 kg|
@@ -86,7 +86,7 @@
 
 ## Problem Definition Version 1.3
 
-|Sr No.| Identify objectives, constraints and Functions|
+|Sr No.| Identify Functions|
 | ---- | ----------------- |
 |1.| The bot must be able to move forward and backward |
 |2.| The bot works efficiently with good battery backup|
