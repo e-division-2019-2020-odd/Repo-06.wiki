@@ -18,9 +18,9 @@
 |2. How many legs must the bot have?| It must have 4 legs|  |  -  | **|
 |3. How much does the bot weigh?| Around 1.5 - 2 kg| ** |  -  | ** |
 |4. How much will the bot cost?| Around 3000 Rs| - |  -  | ** |
-|5. How long does the battery last?| 4-5 hours| ** | - | ** |
+|5. How long does the battery last?| 4-5 hours| ** | - | - |
 |6. How big should the bot be?| Maximum 1x1x1 foot|  | - | ** |
-|7. What type of walking mechanism should the bot exhibit?| Like an insect or animal | **| - | ** | 
+|7. What type of walking mechanism should the bot exhibit?| Like an insect or animal | **| - | - | 
 |8. What age group of children can handle it ?| Children between the age of 10-15 can use it| ** | - | - |
 |9. What learning is expected for children?| About diversity in the way the bones are arranged for walking| ** | - | -|
  
@@ -60,7 +60,8 @@
 ## 1.1 The Problem Definition Is Formulated As Follows 
 
 ## Problem Definition Version 1.1
-_design a bot for the students of age group 13-15 to showcase the mechanism of gaits of animals and insects. The bot must not be very big and the cost must be affordable and reasonable._
+_Design a bot for the students of age group 13-15 to showcase the mechanism of gaits of animals and insects. The bot must not be very big and the cost must be affordable and reasonable. The bot must be easy for the students to operate and easy to carry and have a good battery backup._
+
 
 |Sr.No| Identify Objectives |
 | --- | ------------------- |
@@ -72,19 +73,20 @@ _design a bot for the students of age group 13-15 to showcase the mechanism of g
 
  
 ## Problem Definition Version 1.2
+_Design a bot having minimum four legs, and the bot must not weigh more than 2000 grams.the cost of the bot must be within 3000 Rupees and the size must not exceed 1x1x1 foot._
+
 
 | Sr No. | Identify Constraints |
 | ------ | -------------------- |
 |1.| The bot must have a minimum of 4 legs|
 |2.| The bot must not weigh more than 2 kg|
 |3.| The bot must be cost efficient|
-|4.| The bot must have a long lasting battery|
-|5.| The bot must be small in size|
-|6.| The bot must be able to mimic the gait of at least one animal or insect|
-|7.| The bot must be light weighted and easy to handle|
+|4.| The bot must be small in size|
+
 
 
 ## Problem Definition Version 1.3
+_Design a bot which is able to move at least forward and backward and is able to sense the obstacles and step back or change its direction. It must exhibit the walking mechanism of animal or insect._
 
 |Sr No.| Identify Functions|
 | ---- | ----------------- |
