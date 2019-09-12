@@ -20,7 +20,6 @@ A School is interested to showcase in its biology lab about how different animal
 Legged robots are a type of mobile robot, which use articulated limbs, such as leg mechanisms, to provide locomotion. They are more versatile than wheeled robots and can traverse many different terrains, though these advantages require increased complexity and power consumption. Legged robots often imitate legged animals, such as humans or insects, in an example of biomimicry.
 
 
-To achieve statically stable walking a robot must have a minimum number of four legs, because during walking at least one leg is in the air. Statically stable walking means that all robots' motion can be stopped at every moment in the gait cycle without overturning.
 
 ![](https://slideplayer.com/slide/10426926/35/images/11/Locomotion+Concepts%3A+Principles+Found+in+Nature.jpg)
 
@@ -61,6 +60,10 @@ Sandfish lizard robot (6). (E) StickyBot (56). (F) RHex (22, 54). (G) MIT Cheeta
 (I) Cornell biped (74). (J) Miniature flapping wing robot (46). (K) Powered ankle–foot prosthesis controlled by a
 neuromuscular model (20). Permissions: (A) M. Triantafyllou; (B) IOP Publishing; (C, E, G, K) IEEE; (D) The
 Royal Society; (F, I, J) AAAS; (H) A. Sproewitz.
+
+## Solution
+To achieve statically stable walking a robot must have a minimum number of four legs, because during walking at least one leg is in the air. Statically stable walking means that all robots' motion can be stopped at every moment in the gait cycle without overturning.
+
 
 
 
