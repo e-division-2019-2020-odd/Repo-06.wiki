@@ -24,7 +24,7 @@
 It might cost upto Rs 3800
 
 
-## working and principle
+
 * Use diodes for the Legs and Antenna , you can also use resistor. All these components are then soldered together on a small etched PCB which forms the thorax of the insect.
 * The insect bot uses a vibration motor as its head, which is powered by a capacitor as its abdomen, which I salvaged from an old toy plane, with specification - 2.8V 5F.
 * Now since we are using a super capacitor to power the insect bot, we will use **2 AA batteries** to power
