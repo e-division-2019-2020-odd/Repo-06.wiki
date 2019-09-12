@@ -25,11 +25,6 @@ To achieve statically stable walking a robot must have a minimum number of four 
 ![](https://slideplayer.com/slide/10426926/35/images/11/Locomotion+Concepts%3A+Principles+Found+in+Nature.jpg)
 
 
-Manipulator performance is defined as:
-* Reach (size of workspace), and dexterity (angular displacement of individual joints).
-* Payload (weight that can be carried).
-* Quickness (how fast it can move).
-* Duty-cycle (how fast it can repeat motions without breaking down).
 
 Our attempts to mimic animal motion have resulted in many technological advances that have revolutionized how manmade machines move through air, in water, and over land.  Despite numerous achievements, engineers and scientists have yet to closely replicate the grace and fluidity of animal movement. 
 
@@ -46,6 +41,13 @@ periodic movements using muscles (which is quite different from the rotational m
 electromagnetic motors), and the generation of asymmetries in the interaction forces with the
 environment, such that periodic movements of muscles are transformed into a forward
 acceleration (as opposed to back-and-forth movements in place)
+
+## Manipulator performance is defined as:
+* Reach (size of workspace), and dexterity (angular displacement of individual joints).
+* Payload (weight that can be carried).
+* Quickness (how fast it can move).
+* Duty-cycle (how fast it can repeat motions without breaking down).
+
 
 
 ![](http://news.mit.edu/sites/mit.edu.newsoffice/files/styles/news_article_image_top_slideshow/public/images/2019/MIT-Mini-Cheetah-01_0.jpg?itok=9wf0KgPp)
