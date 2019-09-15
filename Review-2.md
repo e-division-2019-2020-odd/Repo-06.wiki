@@ -29,7 +29,9 @@ Black Box
 
 
  Task 2.3: List the functions of the system shown in the video.
-|1.| ------------ | 
+
+|Sl.No| ------------ | 
+|1.| 
 |2.|
 |3.|
 |4.|
