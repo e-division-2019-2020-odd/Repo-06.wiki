@@ -11,7 +11,7 @@ We used a creep gait as its one of the simplest, slowest and yet smoothest of al
 |4.|**a servo shield**| The Arduino Motor Shield is based on the L298 (datasheet), which is a dual full-bridge driver designed to drive inductive loads such as relays, solenoids, DC and stepping motors. It lets you drive two DC motors with your Arduino board, controlling the speed and direction of each one independently.|https://store.arduino.cc/usa/arduino-motor-shield-rev3|
 |5.| **Holder**|A battery holder is one or more compartments or chambers for holding a battery. For dry cells, the holder must also make electrical contact with the battery terminals.|
 |6.|**ultrasonic sensor**| for obstacle avoiding| http://cmra.rec.ri.cmu.edu/content/electronics/boe/ultrasonic_sensor/1.html|
-|7.|**Arduino Files**| Allows you to manage sketches with more than one file . These can be normal Arduino code files (no visible extension), C files (.c extension), C++ files (.cpp), or header files (.h).|http://bit.ly/2vXeJ5I|
+|7.|hc 05 bluetooth module| for smartphone control | https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05|
 |8.|**IR sensor**|IR sensors are used to detect obstacles and sense the size|
 |9.|**2 AA batteries**|to power|
 |10.|
