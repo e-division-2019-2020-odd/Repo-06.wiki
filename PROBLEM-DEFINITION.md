@@ -16,7 +16,7 @@
 | ----------------- | ------ | --------- | -------- | ----------- |
 |1. What is the purpose of this walking bot? | To showcase in biology lab about how different animals and insects walk| ** | - | - |
 |2. How many legs must the bot have?| It must have 4 legs|  |  -  | **|
-|3. How much does the bot weigh?| Around 1.5 - 2 kg| ** |  -  | ** |
+|3. How much does the bot weigh?| Around 1.5 - 2 kg| - |  -  | ** |
 |4. How much will the bot cost?| Around 3000 Rs| - |  -  | ** |
 |5. How long does the battery last?| 4-5 hours| ** | - | - |
 |6. How big should the bot be?| Maximum 1x1x1 foot|  | - | ** |
@@ -38,11 +38,11 @@
  
 |Sr no | Objectives |
 | ---- | ---------- |
-|1.| The bot must be made safe (use of safe metal and plastic)|
-|2.| The bot must be affordable (less initial cost, low maintenance|
-|3.| The bot must be user friendly (easy to use, easy to carry)|
-|4.| The bot must not occupy a lot of space|
-|5.| The bot must have a good battery backup (easily chargeable)|
+
+|1.| The bot must be affordable (less initial cost, low maintenance|
+|2.| The bot must be user friendly (easy to use, easy to carry)|
+|3.| The bot must not occupy a lot of space|
+|4.| The bot must have a good battery backup (easily chargeable)|
 
 ## 1.2 Prioritize The Identified Design Objectives 
 
