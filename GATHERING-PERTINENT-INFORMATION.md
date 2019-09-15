@@ -22,10 +22,7 @@ We used a creep gait as its one of the simplest, slowest and yet smoothest of al
 It might cost upto Rs 3800
 
 
-
-* Use diodes for the Legs and Antenna , you can also use resistor. All these components are then soldered together on a small etched PCB which forms the thorax of the insect.
-* The insect bot uses a vibration motor as its head, which is powered by a capacitor as its abdomen, which I salvaged from an old toy plane, with specification - 2.8V 5F.
-* Now since we are using a super capacitor to power the insect bot, we will use **2 AA batteries** to power
+![](https://cdn.instructables.com/F2E/VNVB/ITS40PKK/F2EVNVBITS40PKK.LARGE.jpg?auto=webp&frame=1&width=1024&fit=bounds)
 
 
 ![](https://cdn.instructables.com/FMJ/401G/IC6IDQN3/FMJ401GIC6IDQN3.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
