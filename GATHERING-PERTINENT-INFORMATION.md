@@ -14,7 +14,8 @@ We used a creep gait as its one of the simplest, slowest and yet smoothest of al
 |7.|hc 05 bluetooth module| for smartphone control | https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05|
 |8.|**IR sensor**|IR sensors are used to detect obstacles and sense the size|
 |9.|**2 AA batteries**|to power|
-|10.|
+|10.| printed circuit board (PCB)| A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a non-conductive substrate.| https://en.wikipedia.org/wiki/Printed_circuit_board|
+|11.|female headers and male headers|Pin header connectors comprise several different means of connection| https://learn.sparkfun.com/tutorials/connector-basics/pin-header-connectors|
 
 ###  Calculate cost estimation of the existing solution 
 It might cost upto Rs 3800
