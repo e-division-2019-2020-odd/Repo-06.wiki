@@ -24,8 +24,9 @@ It might cost upto Rs 3800
 
 ![](https://cdn.instructables.com/F2E/VNVB/ITS40PKK/F2EVNVBITS40PKK.LARGE.jpg?auto=webp&frame=1&width=1024&fit=bounds)
 
-
 ![](https://cdn.instructables.com/FMJ/401G/IC6IDQN3/FMJ401GIC6IDQN3.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
+
+![](https://cdn.instructables.com/FLB/F5I3/IU9UQFIE/FLBF5I3IU9UQFIE.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
 ![](https://cdn.instructables.com/FBA/OWYL/QNCEP27TLGI/FBAOWYLQNCEP27TLGI.LARGE.jpg?auto=webp&fit=bounds)
 
