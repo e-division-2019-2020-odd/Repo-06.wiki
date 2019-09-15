@@ -82,8 +82,6 @@ _Design a bot having minimum four legs, and the bot must not weigh more than 200
 |3.| The bot must be cost efficient|
 |4.| The bot must be small in size|
 
-
-
 ## Problem Definition Version 1.3
 _Design a bot which is able to move at least forward and backward and is able to sense the obstacles and step back or change its direction. It must exhibit the walking mechanism of an animal._
 
