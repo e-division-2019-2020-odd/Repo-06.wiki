@@ -38,7 +38,6 @@
  
 |Sr no | Objectives |
 | ---- | ---------- |
-
 |1.| The bot must be affordable (less initial cost, low maintenance|
 |2.| The bot must be user friendly (easy to use, easy to carry)|
 |3.| The bot must not occupy a lot of space|
