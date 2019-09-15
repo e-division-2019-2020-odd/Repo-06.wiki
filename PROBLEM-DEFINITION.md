@@ -14,7 +14,7 @@
 
 | Questions such as | Answer | Objective | Function | Constraints |
 | ----------------- | ------ | --------- | -------- | ----------- |
-|1. What is the purpose of this walking bot? | To showcase in biology lab about how different animals and insects walk| ** | - | - |
+|1. What is the purpose of this walking bot? | To showcase in biology lab about how different animals and insects walk| ✔  | - | - |
 |2. How many legs must the bot have?| It must have 4 legs| - |  -  | ✔ |
 |3. How much does the bot weigh?| Around 1.5 - 2 kg| - |  -  | ✔  |
 |4. How much will the bot cost?| Around 3000 Rs| - |  -  | ✔  |
