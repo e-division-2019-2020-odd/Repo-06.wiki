@@ -64,7 +64,7 @@ Task 2.3.2: Write the glass box representation of the system in terms of functio
 
 
 Task 2.3.3: Morphological Chart
+
 |Functions|Mean1|Mean2|Mean3|Mean4|
 | ------- | --- | --- | --- | --- |
-
-
+|1.|
