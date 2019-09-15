@@ -1,6 +1,7 @@
 Task 2.1: Formulate The Problem Definition by listing Constraints Functions An Objects 
 
 Problem Definition:
+
  _Design a bot for the students of age group 13-15 to showcase the mechanism of gaits of animals. The bot must not be very big and the cost must be affordable and reasonable. The bot must be easy for the students to operate and easy to carry and have a good battery backup.A bot having minimum four legs, and the bot must not weigh more than 2000 grams.the cost of the bot must be within 3000 Rupees and the size must not exceed 1x1x1 foot._
 
 Task 2.2: List the inputs, outputs of the system and represent black box model
