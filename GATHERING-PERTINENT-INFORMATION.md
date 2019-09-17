@@ -6,15 +6,15 @@ We used a creep gait as its one of the simplest, slowest and yet smoothest of al
 |Sr.No| Components or parts used Electronics / Mechanical | Mechanism/working principle identified | links |
 | --- | ------------------------------------------------- | -------------------------------------- | ----- |
 |1.|**Arduino**| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.| https://www.arduino.cc/en/Guide/ArduinoMega2560 |
-|2.| 2 mm thick clear acrylic| for the body and legs of the bot|https://en.wikipedia.org/wiki/Poly(methyl_methacrylate) |
+|2.| **2 mm thick clear acrylic**| for the body and legs of the bot|https://en.wikipedia.org/wiki/Poly(methyl_methacrylate) |
 |3.|**12 servo motors**|It is tiny and lightweight with high output power. This servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. | https://goo.gl/HyaBLC|
 |4.|**a servo shield**| It lets you drive two DC motors with your Arduino board, controlling the speed and direction of each one independently.|https://store.arduino.cc/usa/arduino-motor-shield-rev3|
 |5.| **Holder**|A battery holder is one or more compartments or chambers for holding a battery. For dry cells, the holder must also make electrical contact with the battery terminals.|
 |6.|**ultrasonic sensor**| for obstacle avoiding| http://cmra.rec.ri.cmu.edu/content/electronics/boe/ultrasonic_sensor/1.html|
-|7.|hc 05 bluetooth module| for smartphone control | https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05|
+|7.|**hc 05 bluetooth module**| for smartphone control | https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05|
 |8.|**IR sensor**|IR sensors are used to detect obstacles and sense the size|
 |9.|**2 AA batteries**|to power|
-|10.| printed circuit board (PCB)| A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a non-conductive substrate.| https://en.wikipedia.org/wiki/Printed_circuit_board|
+|10.| **printed circuit board (PCB)**| A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a non-conductive substrate.| https://en.wikipedia.org/wiki/Printed_circuit_board|
 |11.|female headers and male headers|Pin header connectors comprise several different means of connection| https://learn.sparkfun.com/tutorials/connector-basics/pin-header-connectors|
 |12.|laser cutter | to cut acrylic sheets| 
 
