@@ -24,6 +24,7 @@
 |8. What age group of children can handle it ?| Children between the age of 10-15 can use it| ✔  | - | - |
 |9. What learning is expected for children?| About diversity in the way the bones are arranged for walking| ✔  | - | -|
 |10. What is the mode of power supply for the bot?| the power is supplied through batteries|  ✔ | - | - |
+|11. can the bot sense obstacles?| the bot has a sensor to sense and respond to obstacles| - | ✔ | - |
 
 ### Following Was The Information Obtained Through Basic Research And Customer Interaction:
 
