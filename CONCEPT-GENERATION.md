@@ -8,10 +8,10 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 |Sl.No|INPUT|OUTPUT|
 | --- | --- | ---- |
-|1.|
-|2.|
-|3.|
-|4.|
+|1. material| 
+|2. Data| commanding the 
+|3. Energy| electrical energy|
+|4. Spatial|
 
 Black Box 
 
