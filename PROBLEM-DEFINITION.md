@@ -23,7 +23,8 @@
 |7. What type of walking mechanism should the bot exhibit?| Like an animal | ✔ | - | - | 
 |8. What age group of children can handle it ?| Children between the age of 10-15 can use it| ✔  | - | - |
 |9. What learning is expected for children?| About diversity in the way the bones are arranged for walking| ✔  | - | -|
- 
+|10. What is the mode of power supply for the bot?| the power is supplied through batteries|  ✔ | - | - |
+
 ### Following Was The Information Obtained Through Basic Research And Customer Interaction:
 
 | Observation And From lit.Survey | Requirements |
