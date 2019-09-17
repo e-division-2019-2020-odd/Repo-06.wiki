@@ -8,8 +8,12 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 |Sl.No|INPUT|OUTPUT|
 | --- | --- | ---- |
-|1. material| sensors, batteries, wires, motors, on-off switch
-|2. Data| programming and commanding the bots movements|
+|1. material|sensors|
+            |batteries|
+ wires, motors, on-off switch
+
+
+|2. Data| program and commands of the bot, specification of the bots movement|
 |3. Energy| electrical energy|
 |4. Spatial|
 
