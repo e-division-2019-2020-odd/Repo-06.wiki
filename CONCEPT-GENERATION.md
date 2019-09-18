@@ -10,7 +10,9 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 
 Black Box 
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/BBB.png?raw=true)
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Capture.PNG?raw=true)
 
 
 
