@@ -24,11 +24,11 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 | Sl.No | FUNCTIONS | 
 | ----- |-----------|
-|1.| Move forward and backward |
-|2.| Sense obstacles|
-|3.| Mimic the gait |
-|4.| |
-|5.| The bot responds to the given commands|
+|1.| receiving commands|
+|2.| sensing|
+|3.| moving|
+|4.| walking|
+
 
 
 
