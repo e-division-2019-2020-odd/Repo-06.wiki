@@ -22,16 +22,14 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
  Task 2.3: List the functions of the system shown in the video.
 
-| Sl.No |  | 
-| ----- |--------|
-|1.| 
-|2.|
-|3.|
-|4.|
-|5.|
-|6.|
-|7.|
-|8.|
+| Sl.No | FUNCTIONS | 
+| ----- |-----------|
+|1.| Move forward and backward |
+|2.| Sense obstacles|
+|3.| Mimic the gait |
+|4.| |
+|5.| The bot responds to the given commands|
+
 
 
 
