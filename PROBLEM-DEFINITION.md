@@ -94,9 +94,9 @@
 
 |Sr No.| Identify Functions|
 | ---- | ----------------- |
-|1.| receiving commands|
-|2.| sensing|
-|3.| moving|
-|4.| walking|
-
+|1.| The bot is able to walk|
+|2.| the bot is able to move in different directions|
+|3.| The bot can mimic the gait of an animal|
+|4.| The bot can sense obstacles and change its direction|
+|5.| The bot responds to the different commands|
 
