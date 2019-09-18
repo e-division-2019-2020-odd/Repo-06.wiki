@@ -61,7 +61,9 @@
 ## 1.1 The Problem Definition Is Formulated As Follows 
 
 ## Problem Definition Version 1.1
-_Design a bot for the students of age group 13-15 to showcase the mechanism of gaits of animals. The bot must not be very big and the cost must be affordable and reasonable. The bot must be easy for the students to operate and easy to carry and have a good battery backup._
+
+
+> _Design a bot for the students of age group 13-15 to showcase the mechanism of gaits of animals. The bot must not be very big and the cost must be affordable and reasonable. The bot must be easy for the students to operate and easy to carry and have a good battery backup._
 
 
 |Sr.No| Identify Objectives |
@@ -74,7 +76,8 @@ _Design a bot for the students of age group 13-15 to showcase the mechanism of g
 
  
 ## Problem Definition Version 1.2
-_Design a bot having minimum four legs, and the bot must not weigh more than 2000 grams.the cost of the bot must be within 3000 Rupees and the size must not exceed 1x1x1 foot._
+
+> _Design a bot having minimum four legs, and the bot must not weigh more than 2000 grams.the cost of the bot must be within 3000 Rupees and the size must not exceed 1x1x1 foot._
 
 
 | Sr No. | Identify Constraints |
@@ -85,7 +88,9 @@ _Design a bot having minimum four legs, and the bot must not weigh more than 200
 |4.| The bot must be small in size|
 
 ## Problem Definition Version 1.3
-_Design a bot which is able to move at least forward and backward and is able to sense the obstacles and step back or change its direction. It must exhibit the walking mechanism of an animal._
+
+
+> _Design a bot which is able to move at least forward and backward and is able to sense the obstacles and step back or change its direction. It must exhibit the walking mechanism of an animal._
 
 |Sr No.| Identify Functions|
 | ---- | ----------------- |
