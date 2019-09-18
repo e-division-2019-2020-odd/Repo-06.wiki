@@ -24,9 +24,9 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 | Sl.No | FUNCTIONS | 
 | ----- |-----------|
-|1.| receiving commands|
+|1.| receiving instructions|
 |2.| sensing|
-|3.| moving|
+|3.| Respond to commands|
 |4.| walking|
 
 
