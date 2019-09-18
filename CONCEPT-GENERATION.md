@@ -6,12 +6,8 @@ Problem Definition:
 
 Task 2.2: List the inputs, outputs of the system and represent black box model
 
-|Sl.No|INPUT|OUTPUT|
-| --- | --- | ---- |
-|1. material|sensors, batteries, wires, motors, on-off switch|
-|2. Data| program and commands of the bot, specification of the bots movement|
-|3. Energy| electrical energy|
-|4. Spatial|
+![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/IMG_20190918_225036.jpg?raw=true)
+
 
 Black Box 
 
