@@ -9,15 +9,9 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/IMG_20190918_225036.jpg?raw=true)
 
 
-##  Black Box 
+##  Black Box
 
-
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Capture.PNG?raw=true)
-
-
-
-
-
+![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/capture2.PNG?raw=true)
 
 
  Task 2.3: List the functions of the system shown in the video.
