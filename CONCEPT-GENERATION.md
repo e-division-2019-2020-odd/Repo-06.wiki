@@ -16,7 +16,7 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
  Task 2.3: List the functions of the system shown in the video.
 
-| Sl.No | FUNCTIONS | 
+| Sl. No | FUNCTIONS | 
 | ----- |-----------|
 |1.| receiving instructions|
 |2.| Respond to commands|
@@ -26,7 +26,7 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 |   |SUB FUNCTIONS|               |
 |---|-------------|---------------|
-|Steps|user actions|system behavior|
+|**Steps**|**user actions**|**system behavior**|
 |1.|switch on| The bot is turned on|
 |2.|commands to move ahead|the signal is sent to the processor|
 |3.||the bot lifts its legs|
