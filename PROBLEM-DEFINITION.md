@@ -94,9 +94,9 @@
 
 |Sr No.| Identify Functions|
 | ---- | ----------------- |
-|1.| The bot must be able to move forward and backward |
-|2.| The bot is able to sense obstacles|
-|3.| The bot is be able to mimic the gait of one animal or insect|
-|4.| The bot is able to exhibit the diversity in the way the bones are arranged for walking in animals|
-|5.| The bot responds to the given commands|
+|1.| receiving commands|
+|2.| sensing|
+|3.| moving|
+|4.| walking|
+
 
