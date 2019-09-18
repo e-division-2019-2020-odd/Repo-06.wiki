@@ -1,6 +1,6 @@
 Task 2.1: Formulate The Problem Definition by listing Constraints Functions An Objects 
 
-Problem Definition:
+## Problem Definition:
 
 >  _Design a bot for the students of age group 13-15 to showcase the mechanism of gaits of animals. The bot must be easy for the students to operate and easy to carry and must have a good battery backup. A bot having minimum four legs, and the bot must not weigh more than 2000 grams.The cost of the bot must be within 3000 Rupees and the size must not exceed 1x1x1 foot._
 
@@ -9,7 +9,7 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/IMG_20190918_225036.jpg?raw=true)
 
 
-Black Box 
+##  Black Box 
 
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/Capture.PNG?raw=true)
