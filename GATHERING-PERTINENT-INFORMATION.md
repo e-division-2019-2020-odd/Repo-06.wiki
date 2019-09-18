@@ -19,7 +19,7 @@ We used a creep gait as its one of the simplest, slowest and yet smoothest of al
 |12.|**laser cutter**| to cut acrylic sheets| 
 
 ###  Calculate cost estimation of the existing solution 
-It might cost upto Rs 3800
+# It might cost upto Rs 3800
 
 
 ![](https://cdn.instructables.com/F2E/VNVB/ITS40PKK/F2EVNVBITS40PKK.LARGE.jpg?auto=webp&frame=1&width=1024&fit=bounds)
