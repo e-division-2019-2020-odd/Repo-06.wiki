@@ -23,6 +23,18 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 |3.| walking|
 |4.| sensing|
 
+
+|   |SUB FUNCTIONS|               |
+|---|-------------|---------------|
+|Steps|user actions|system behavior|
+|1.|switch on| The bot is turned on|
+|2.|commands to move ahead|the signal is sent to the processor|
+|3.||the bot lifts its legs|
+|4.||the bot places its leg forward|
+|5.||the bot moves in a specific direction|
+|6.|commands to change direction| change in direction of walking|
+|7.|commands to change speed| the speed varies|
+
  
 
 
