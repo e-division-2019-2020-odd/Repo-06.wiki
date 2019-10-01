@@ -1,8 +1,8 @@
 ## Weightage of objectives
 | Objectives | Weightage |
 |------------|-----------|
-|safety|             |
-|cost efficient|     |
-|user friendly|      |
-|less space|         |
-|battery efficiency| |
+|safety|    9         |
+|cost efficient|  6   |
+|user friendly|   7   |
+|less space|      5   |
+|battery efficiency|8 |
