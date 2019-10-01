@@ -1,3 +1,83 @@
+# Conceptual design
+
+## Pentagraph leg
+* Stepper motors are used for movement 
+* Aurdion is used for input command
+* The bot gallopes
+* Its actions depemd on the voice command
+
+## Mammalian leg
+* Servo motors are used for movement
+* Bluetooth is used for input  command 
+* IR sensors are used to detect any obstacles 
+* Acrylic sheet for body 
+* 6V battery 
+
+## Pantograph Leg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Weightage of objectives
 | Objectives | Weightage |
 |------------|-----------|
