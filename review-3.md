@@ -43,7 +43,7 @@
 | |User friendly|5|A person should know how to operate it, it needs some basic knowledge|
 | |Less space|7|It is compact and does not consume a lot of space
 | |Battery efficiency|9|Its charging and battery lasting capacity is long and dose not have any issues with battery|
-|-------|------------|------------|---------------|
+|-|------------------|-|-------------------------------------------------------------------------------------------|
 |Mammalian leg|Safety|9|it is the most safe to use|
 | |Cost efficient|5|It is a advanced machine with a lot of qualities amd thus is costlier comparitivey|
 | |User friendly|8|It is very easy and simple to use|
