@@ -11,7 +11,7 @@
 * Bluetooth is used for input  command 
 * IR sensors are used to detect any obstacles 
 * Acrylic sheet for body 
-* 6V battery 
+* The bot shows crawling motion 
 
 ## Pantograph Leg
 * Touch sensor is used to detect obstacles
@@ -20,57 +20,19 @@
 * IR remote control is to control movement of robot 
 * The bot shows rollling motion
 
+## Simple two-link leg
+* Potientometer is used for movement of bot 
+* Buttons act as input command
+* The bot walks
+* IR sensor is used to recieve instructions and sense
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Identified and prioritised objectives 
+1.safety
+2.battery efficiency
+3.user friendly 
+4.cost efficient
+5.less space
 
 
 
