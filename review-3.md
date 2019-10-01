@@ -53,9 +53,11 @@
 | | User friendly|8| it is very easy to operate, and can easily be used by students|
 | |Less space|7|the bot does not consume to much space|
 | |battery efficiency|5|The bot's charge does not last for to long|
-
-
-
+|Simple two-link leg|Safety|7|The bot is safe to use, but students should be guided and accompanied by a suervisor|
+| |Cost effective|5|The bot is a bit expensive as it exhibits great features|
+| |User friendly|9| It is very easy to use and also possesses new and easy features for use|
+| |Less space|8|It is a compact and feasible bot|
+| |battery efficiency|6|The battery can alsi upto 4-5 hours|
 
 
 
