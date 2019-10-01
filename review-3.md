@@ -14,6 +14,11 @@
 * 6V battery 
 
 ## Pantograph Leg
+* Touch sensor is used to detect obstacles
+* DC motors are used for movemet of legs 
+* Battery for the working of DC motors
+* IR remote control is to control movement of robot 
+* The bot shows rollling motion
 
 
 
