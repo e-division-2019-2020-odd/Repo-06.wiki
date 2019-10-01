@@ -28,11 +28,11 @@
 
 
 # Identified and prioritised objectives 
-1. 1.safety
-1. 2.battery efficiency
-1. 3.user friendly 
-1. 4.cost efficient
-1. 5.less space
+1. safety
+1. battery efficiency
+1. user friendly 
+1. cost efficient
+1. less space
 
 
 
