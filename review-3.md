@@ -43,12 +43,16 @@
 | |User friendly|5|A person should know how to operate it, it needs some basic knowledge|
 | |Less space|7|It is compact and does not consume a lot of space
 | |Battery efficiency|9|Its charging and battery lasting capacity is long and dose not have any issues with battery|
-|-|------------------|-|-------------------------------------------------------------------------------------------|
 |Mammalian leg|Safety|9|it is the most safe to use|
 | |Cost efficient|5|It is a advanced machine with a lot of qualities amd thus is costlier comparitivey|
 | |User friendly|8|It is very easy and simple to use|
 | |Less space|7| The bot is of average size and does not require special extra space |
-| |Battery efficient|6|The battery lasts upto 2-3 hours after continuous use| 
+| |Battery efficient|6|The battery lasts upto 2-3 hours after continuous use|
+| Pantograph Leg|safety|6| It is not extriemly safe|
+| | Cost efficient|9|it is a very affordable and cheep machine|
+| | User friendly|8| it is very easy to operate, and can easily be used by students|
+| |Less space|7|the bot does not consume to much space|
+| |battery efficiency|5|The bot's charge does not last for to long|
 
 
 
