@@ -39,10 +39,10 @@
 |Design idea name|Objectives|Score given|Justification|
 |----------------|----------|-----------|-------------|
 |Pentagraph leg|Safety|8|Bot is safe, no harm|
-| |Cost efficient|6|It is not very expensive and is easily affordable|
-| |User friendly|5|A person should know how to operate it, it needs some basic knowledge|
-| |Less space|7|It is compact and does not consume a lot of space
-| |Battery efficiency|9|Its charging and battery lasting capacity is long and dose not have any issues with battery|
+| Cost efficient|6|It is not very expensive and is easily affordable|
+| User friendly|5|A person should know how to operate it, it needs some basic knowledge|
+|Less space|7|It is compact and does not consume a lot of space
+| Battery efficiency|9|Its charging and battery lasting capacity is long and dose not have any issues with battery|
 
 
 
