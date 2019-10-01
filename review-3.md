@@ -2,7 +2,7 @@
 | Objectives | Weightage |
 |------------|-----------|
 |safety|    9         |
-|cost efficient|  6   |
-|user friendly|   7   |
-|less space|      5   |
 |battery efficiency|8 |
+|user friendly|   7   |
+|cost efficient|  6   |
+|less space|      5   |
