@@ -10,3 +10,6 @@
 |5|Acrylic or foam sheet|acrylic or foam|used for legs and base|1|cutting and bending|
 |6|Nuts and bolts|Metal|used for assembling different parts|20-30|Lubricants|
 |7|Springs|Steel|For improved legs|10|-|
+|8|Breadboard|white plastic|components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate|1|-|
+|9|IR sensors|-|detect obstacles and sense the size|1|-|
+|10|Female headers and Male headers|Wires|Used to connect different parts of the machines|soldering|
