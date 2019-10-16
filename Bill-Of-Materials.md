@@ -1,0 +1,5 @@
+# Bill Of Materials
+
+
+| Sl no. | Part Name | material with which the part is made up of | Description of part | Quantity required |fabrication process |
+|--------|-----------|--------------------------------------------|---------------------|-------------------|-----------------------|
