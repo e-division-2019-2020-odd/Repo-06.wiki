@@ -5,4 +5,8 @@
 |--------|-----------|--------------------------------------------|---------------------|-------------------|-----------------------|
 | 1 | Servo motor | - |can push or rotate an object with great precision|12|-|
 |2|Arduino|-| it is an open-source electronics platform or board and the software used to program it|1|-|
-|3|Servo controller|-|is an automatic device that uses error-sensing negative feedback to correct the action of a mechanism|1|-|
+|3|Servo controller|-| it is an automatic device that uses error-sensing negative feedback to correct the action of a mechanism|1|-|
+|4|Battery pack|Batteries| a set of any number of identical batteries or individual battery cells|1|-|
+|5|Acrylic or foam sheet|acrylic or foam|used for legs and base|1|cutting and bending|
+|6|Nuts and bolts|Metal|used for assembling different parts|20-30|Lubricants|
+|7|Springs|Steel|For improved legs|10|-|
