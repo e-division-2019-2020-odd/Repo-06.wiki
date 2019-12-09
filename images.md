@@ -1,1 +1,1 @@
-![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/p2.PNG?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/p1.PNG?raw=true)![](https://github.com/e-division-2019-2020-odd/Repo-06/blob/master/p2.PNG?raw=true)
